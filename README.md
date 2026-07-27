@@ -49,8 +49,7 @@ data-science/
 ├── datasets/
 ├── notebooks/
 ├── README.md
-├── LICENSE
-└── .gitignore
+└── LICENSE
 ```
 
 ---
